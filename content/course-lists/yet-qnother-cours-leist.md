@@ -1,0 +1,8 @@
+---
+content_type: course-lists
+courses: []
+description: ''
+draft: false
+title: Yet qnother cours leist
+uid: 3a6ad529-8007-45ca-a113-2b84dd17b6ef
+---
