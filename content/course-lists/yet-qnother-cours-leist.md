@@ -1,6 +1,8 @@
 ---
 content_type: course-lists
-courses: []
+courses:
+- id: courses/anim100-finding-nemo-fall-2020
+  title: Finding Nemo
 description: ''
 draft: false
 title: Yet qnother cours leist
