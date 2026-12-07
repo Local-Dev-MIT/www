@@ -3,6 +3,8 @@ content_type: course-lists
 courses:
 - id: courses/anim100-finding-nemo-fall-2020
   title: Finding Nemo
+- id: courses/phy100-intro-to-mechanics-spring-2025
+  title: Intro to Mechanics
 description: ''
 draft: false
 title: Yet qnother cours leist
